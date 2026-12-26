@@ -15,4 +15,7 @@ arrays \
 all the usual operators \
 limited types void, bool, char, string (char array as we have in c) \
 int is a signed char as per his ISA (this can be extended but requires asm methods for operations instead of native\
+\
+25 Dec : worked on the AST -> ASM code generation. Got most of the type promotions working during expression evaluation.\
+Im trying to stick to c specs as much as possible. Arrays are more of an issue than I thought. The MattBatWings CPU doesnt have native MUL which makes multi-array indexing an issue, ie. int x[2][3]; x[a][b] ==> *(x + a*2 + b) Note the MUL which cant be done so easily.
 
